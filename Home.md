@@ -19,6 +19,11 @@ Veja o nome do container que está sendo executado e execute:
 docker exec -it { SUBSTITUA AQUI O NOME DO CONTAINER SEM "{" e "}" } /bin/bash
 ```
 
+exemplo:
+```
+docker exec -it grabber-backend-order-manager-1 /bin/bash
+```
+
 ## Python
 
 ### Como executo os testes?
